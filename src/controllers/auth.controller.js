@@ -61,6 +61,7 @@ async function loginUser(req,res){
             fullName:user.fullName,
             email:user.email
         }
+        ,token
     })
 }
 

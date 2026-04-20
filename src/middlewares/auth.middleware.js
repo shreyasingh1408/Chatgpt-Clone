@@ -11,7 +11,7 @@ async function authUser(req,res,next){
     }
     try{
         const decoded=jwt.verify(token,process.env.JWT_SECRET)
-        const user=await userModel.findById(decoded.id)
+        const user=await userModel.findById(decoded.userId)
         req.user=user
         next()
         
